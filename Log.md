@@ -1,4 +1,5 @@
 09/29/2016 :: 7:00pm-9:00pm
+
      Group met up and discussed what we would use for each part of our project.
 
      Android:
