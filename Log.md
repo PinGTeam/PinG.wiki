@@ -1,21 +1,33 @@
 09/29/2016 :: 7:00pm-9:00pm
 
-     Group met up and discussed what we would use for each part of our project.
+***
+
+     Group met up and discussed what IDEs to use, how work will be portioned, and what will be necessary to        accomplish iteration 1.
 
      Android:
-          -Junit Tests
-          -Android Studio
+          -Junit Tests for unit testing
+          -Android Studio for IDE
 
-     IOs:
-          -Unit Test
-          -XCode
+     IOS:
+          -Unit Tests for IOS
+          -XCode for IDE
 
      DB:
-          -MYSQL(Technical issues getting to schools database)
+          -MYSQL E-R Diagram and Relational Schema was theorized and implemented. (committed to the wiki)
 
      GUI:
-          -3 screens, one for log in info, one for map interface, and one for ping
-           creation and description.
+          -3 screens, one for log in info, one for map interface, and one for event creation and description.
+           
 
-     The team now knows what each group will be using to complete their parts. Each group will
-     now experiment with those things and meet up again next Tuesday.
+     The team is now on the same page and knowledgeable in every area due to efficient communication regarding   all aspects of the project.
+
+
+     Each group will continue to work on their portion of the project until our next meeting on Tuesday.
+
+***
+
+UI:
+![UI](https://github.com/PinGTeam/PinG/blob/master/UI.png)
+
+E-R Diagram and Relational Schema for Iteration 1:
+![E-R and Relational Schema](https://github.com/PinGTeam/PinG/blob/master/Iteration1%20E-R%20and%20Relational%20Schema.pdf)
