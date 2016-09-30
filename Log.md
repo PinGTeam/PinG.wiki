@@ -2,7 +2,7 @@
 
 ***
 
-     Group met up and discussed what IDEs to use, how work will be portioned,
+     Group met to wrap up what IDEs to use, how work will be portioned,
      and what will be necessary to accomplish iteration 1.
 
      Android:
