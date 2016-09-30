@@ -16,5 +16,5 @@
           -3 screens, one for log in info, one for map interface, and one for ping
            creation and description.
 
-     The team now knows what each group will be using to complete their parts. Each group will now
-     experiment with those things and meet up again next Tuesday.
+     The team now knows what each group will be using to complete their parts. Each group will
+     now experiment with those things and meet up again next Tuesday.
