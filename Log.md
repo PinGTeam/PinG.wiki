@@ -2,7 +2,8 @@
 
 ***
 
-     Group met up and discussed what IDEs to use, how work will be portioned, and what will be necessary to        accomplish iteration 1.
+     Group met up and discussed what IDEs to use, how work will be portioned,
+     and what will be necessary to accomplish iteration 1.
 
      Android:
           -Junit Tests for unit testing
@@ -13,16 +14,20 @@
           -XCode for IDE
 
      DB:
-          -MYSQL E-R Diagram and Relational Schema was theorized and implemented. (committed to the wiki)
+          -MYSQL E-R Diagram and Relational Schema was theorized
+          and implemented. (committed to the wiki)
 
      GUI:
-          -3 screens, one for log in info, one for map interface, and one for event creation and description.
+          -3 screens, one for log in info, one for map interface,
+          and one for event creation and description.
            
 
-     The team is now on the same page and knowledgeable in every area due to efficient communication regarding   all aspects of the project.
+     The team is now on the same page and knowledgeable in every area
+     due to efficient communication regarding all aspects of the project.
 
 
-     Each group will continue to work on their portion of the project until our next meeting on Tuesday.
+     Each group will continue to work on their portion of the project
+     until our next meeting on Tuesday.
 
 ***
 
