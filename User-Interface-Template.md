@@ -1,1 +1,1 @@
-![Ping UI Template](https://pingappteam.slack.com/messages/general/files/F2HSWMAUA/)
+https://pingappteam.slack.com/messages/general/files/F2HSWMAUA/
