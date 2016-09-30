@@ -1,6 +1,7 @@
 [GUI Design](https://files.slack.com/files-pri/T2CNU43KK-F2HRSDZQS/img_20160929_201853860.jpg)
 
 Choosing UI Icons for app interface:
+
 ![](https://nucleo1-ambercreativelab.netdna-ssl.com/wp-content/themes/nucleo-webapp-12/img/icons-all/ui_mini_all.png)
 ![](https://nucleo1-ambercreativelab.netdna-ssl.com/wp-content/themes/nucleo-webapp-12/img/icons-all/design_mini_all.png)
 ![](https://nucleo1-ambercreativelab.netdna-ssl.com/wp-content/themes/nucleo-webapp-12/img/icons-all/business_mini_all.png)
