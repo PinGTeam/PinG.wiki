@@ -1,0 +1,28 @@
+Individual Group Meeting Log 10/02/2016 :: 12:00-2:30
+
+Involving Richard Hamm and Zach Sirotto in regards to developing the database for iteration 1.
+
+***
+
+     Pair-Programming 10/2/2016 12:00-2:30 (Richard and Zach)
+
+     Richard typed the queries and the database schema, while Zach committed to the database.
+
+     **Completed Tasks on 10/02/2016:**
+
+     Created 'users' table and 'events' table.
+     Created store procedures for:
+*      Inserting users into the database.
+*      Inserting an event into the database.
+
+
+* Next group meeting on Tuesday we must discuss as a mechanical problem:
+     How to calculate the radius of events when retrieving queries of nearby events on the map.
+
+A lot of communication is necessary, especially between the middle tier programmers, in order for us all to be on the same page to make the all code compatible with one-another.
+
+* For iteration 1: there should be a set distance for calculating the radius when querying events.
+* Maybe in later iterations, we could expand upon this and make the distance change depending on how zoomed in onto the map you are. 
+
+
+The sprint backlog will be updated to show the work done in this meeting.
