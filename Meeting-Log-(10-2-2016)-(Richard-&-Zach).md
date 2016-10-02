@@ -27,3 +27,4 @@ A lot of communication is necessary, especially between the middle tier programm
 When a user logins in, the userID must be stored in a local variable to be used when querying the database (i.e., creating an event).
 
 The sprint backlog will be updated to show the work done in this meeting.
+[https://docs.google.com/spreadsheets/d/1_V5KYlxxZzFJKy9qB84Ts0xWtTFlTTzX9_jYfRNmAxE/edit?ts=57eda5d7#gid=0](https://docs.google.com/spreadsheets/d/1_V5KYlxxZzFJKy9qB84Ts0xWtTFlTTzX9_jYfRNmAxE/edit?ts=57eda5d7#gid=0)
