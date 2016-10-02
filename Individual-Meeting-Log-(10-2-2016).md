@@ -12,8 +12,8 @@ Completed Tasks on 10/02/2016:
 
      Created 'users' table and 'events' table.
      Created store procedures for:
-*      Inserting users into the database.
-*      Inserting an event into the database.
+          Inserting users into the database.
+          Inserting an event into the database.
 
 
 * Next group meeting on Tuesday we must discuss as a mechanical problem:
