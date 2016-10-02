@@ -1,4 +1,4 @@
-Individual Group Meeting Log 10/02/2016 :: 12:00-2:30
+**Individual Group Meeting Log 10/02/2016 :: 12:00-2:30**
 
 Involving Richard Hamm and Zach Sirotto in regards to developing the database for iteration 1.
 
@@ -10,7 +10,7 @@ Richard typed the queries and the database schema, while Zach committed to the d
 
 ***
 
-Completed Tasks on 10/02/2016:
+**Completed Tasks on 10/02/2016:**
 
      Created 'users' table and 'events' table.
      Created store procedures for:
