@@ -19,7 +19,7 @@ Completed Tasks on 10/02/2016:
 * Next group meeting on Tuesday we must discuss as a mechanical problem:
      How to calculate the radius of events when retrieving queries of nearby events on the map.
 
-A lot of communication is necessary, especially between the middle tier programmers, in order for us all to be on the same page to make the all code compatible with one-another.
+A lot of communication is necessary, especially between the middle tier programmers, in order for us all to be on the same page to make all the code compatible with one-another.
 
 * For iteration 1: there should be a set distance for calculating the radius when querying events.
 * Maybe in later iterations, we could expand upon this and make the distance change depending on how zoomed in onto the map you are. 
