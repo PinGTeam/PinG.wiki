@@ -14,7 +14,7 @@ Completed Tasks on 10/02/2016:
      Created store procedures for:
           Inserting users into the database.
           Inserting an event into the database.
-
+     Created tests for store procedures to ensure proper functionality.
 
 * Next group meeting on Tuesday we must discuss as a mechanical problem:
      How to calculate the radius of events when retrieving queries of nearby events on the map.
