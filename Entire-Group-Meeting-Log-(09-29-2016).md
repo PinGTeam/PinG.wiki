@@ -35,4 +35,4 @@ UI:
 ![UI](https://github.com/PinGTeam/PinG/blob/master/UI.png)
 
 E-R Diagram and Relational Schema for Iteration 1:
-[https://github.com/PinGTeam/PinG/blob/master/Iteration1%20E-R%20and%20Relational%20Schema.pdf](https://github.com/PinGTeam/PinG/blob/master/Iteration1%20E-R%20and%20Relational%20Schema.pdf)
+[https://github.com/PinGTeam/PinG/blob/master/Source-Code/Database/Iteration1/Iteration1%20E-R%20and%20Relational%20Schema.pdf](https://github.com/PinGTeam/PinG/blob/master/Source-Code/Database/Iteration1/Iteration1%20E-R%20and%20Relational%20Schema.pdf)
