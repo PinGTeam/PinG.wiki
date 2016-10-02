@@ -1,4 +1,4 @@
-09/29/2016 :: 7:00pm-9:00pm
+Entire Group Meeting Log 09/29/2016 :: 7:00pm-9:00pm at Strozier
 
 ***
 
