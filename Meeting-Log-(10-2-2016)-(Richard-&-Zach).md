@@ -6,7 +6,7 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
 
 Pair-Programming 10/2/2016 12:00-2:30 (Richard and Zach)
 
-Richard typed the queries and the database schema, while Zach assisted and committed work to the database.
+Richard typed the queries and the database schema, with Zach assisting and committing code to the DB.
 
 ***
 
