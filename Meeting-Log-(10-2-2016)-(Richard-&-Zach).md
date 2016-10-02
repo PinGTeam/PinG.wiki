@@ -18,7 +18,8 @@ Richard typed the queries and the database schema, while Zach committed to the d
           Inserting an event into the database.
      Performed tests on store procedures to ensure proper functionality.
 
-Stored procedures and create table statements have been committed to the 'Source Code/Database' directory in GIT master branch.
+**Stored procedures and create table statements have been committed to the 'Source Code/Database' directory in GIT master branch:**
+[https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database](https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database)
 
 ***
 
