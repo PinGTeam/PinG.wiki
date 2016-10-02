@@ -24,6 +24,7 @@ A lot of communication is necessary, especially between the middle tier programm
 * For iteration 1: there should be a set distance for calculating the radius when querying events.
 * Maybe in later iterations, we could expand upon this and make the distance change depending on how zoomed in onto the map you are. 
 
+**Note for IOS and Android Programmers:**
 When a user logins in, the userID must be stored in a local variable to be used when querying the database (i.e., creating an event).
 
 The sprint backlog will be updated to show the work done in this meeting.
