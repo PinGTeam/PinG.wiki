@@ -19,7 +19,7 @@ Richard typed the queries and the database schema, with Zach assisting and commi
      Performed tests on store procedures to ensure proper functionality.
 
 **Stored procedures and create table statements have been committed to the 'Source Code/Database' directory in GIT master branch:**
-[https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database](https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database)
+[https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database/Iteration1](https://github.com/PinGTeam/PinG/tree/master/Source-Code/Database/Iteration1)
 
 ***
 
