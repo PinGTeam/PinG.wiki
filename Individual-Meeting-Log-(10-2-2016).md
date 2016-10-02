@@ -4,11 +4,11 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
 
 ***
 
-     Pair-Programming 10/2/2016 12:00-2:30 (Richard and Zach)
+Pair-Programming 10/2/2016 12:00-2:30 (Richard and Zach)
 
-     Richard typed the queries and the database schema, while Zach committed to the database.
+Richard typed the queries and the database schema, while Zach committed to the database.
 
-     **Completed Tasks on 10/02/2016:**
+Completed Tasks on 10/02/2016:
 
      Created 'users' table and 'events' table.
      Created store procedures for:
