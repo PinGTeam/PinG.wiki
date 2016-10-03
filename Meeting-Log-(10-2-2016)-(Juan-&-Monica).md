@@ -16,4 +16,4 @@ Pending issues:
 We were able to connect to a MySQL database in dbsrv2 but we were not able to query it. Hopefully this is just a dumb issue and we will be able to fix it before next meeting.
 
 The sprint backlog will be updated to show the work done in this meeting:
-https://docs.google.com/spreadsheets/d/1_V5KYlxxZzFJKy9qB84Ts0xWtTFlTTzX9_jYfRNmAxE/edit?ts=57eda5d7#gid=0
+[https://github.com/PinGTeam/PinG/tree/master/backlogs](https://github.com/PinGTeam/PinG/tree/master/backlogs)
