@@ -39,21 +39,24 @@ Entire Group Meeting Log 10/04/2016 :: 7:00pm-9:00pm at Strozier
      Therefore, we came to the conclusion that for iteration 1, we will calculate the radius of events
      on the front end level prior to querying by evaluating the zoom distance of the screen 
 
+In conclusion:
 For iteration 1 there will be no set limit on the screen's zoom level. (i.e.: the user can zoom in/out as much as desired)
 And the distance for querying nearby events will be based off how zoomed in the map is.
 
 
 ***
 
-The group discussed different themes for the map view and concluded with the following interface:
+The group also discussed different themes for the map view and concluded with the following interface:
 ![https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png](https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png)
 
-We also discussed the syntax for the back-end stored procedure that queries the events in a given coordinate plane.
-GetEventInArea(beginLatitude, beginLongitude, endLatitude, endLongitude)
+Additionally, we discussed the syntax for the back-end stored procedure that queries the events in a given coordinate plane.
+
+     GetEventInArea(beginLatitude, beginLongitude, endLatitude, endLongitude)
 
 ***
+As we discussed our progress on PinG, we realized we had an issue with our methods of implementation. 
 
-Additionally, given the constraints of the database being located on FSU's dbsrv2.cs.fsu.edu, we must be logged into either linprog or websrv2 in order to call the stored procedures located on the MySQL database. Therefore, we agreed on using implicit PHP scripts for the middle-tier in order to properly communicate with the back-end and front-end.
+Problem: given the constraints of the database being located on FSU's dbsrv2.cs.fsu.edu, we must be logged into either linprog or websrv2 in order to call the stored procedures located on the MySQL database. This presented issues with our previous plan because we were going to use Flask as a middle tier layer. Systems group will be contacted tomorrow to see if Flask is still a potential option. However, in the case that we cannot use flask, we agreed on using implicit PHP scripts and host them on FSU's websrv2 for the middle-tier in order to properly communicate with the back-end and front-end.
 
 ***
 
