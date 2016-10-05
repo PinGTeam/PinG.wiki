@@ -67,3 +67,6 @@ due to efficient communication regarding all aspects of the project.
 
 Each group will continue to work on their portion of the project
 until our next meeting on Thursday.
+
+Link to GUI Icons for Front-End Interface:
+[https://github.com/PinGTeam/PinG/tree/master/GUI](https://github.com/PinGTeam/PinG/tree/master/GUI)
