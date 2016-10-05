@@ -43,8 +43,6 @@ A lot of communication is necessary, especially between the middle tier programm
 * For iteration 1: there should be a set distance for calculating the radius when querying events.
 * Maybe in later iterations, we could expand upon this and make the distance change depending on how zoomed in onto the map you are. 
 
-We also discussed the syntax for the back-end stored procedure that queries the events in a given coordinate plane.
-GetEventInArea(beginLatitude, beginLongitude, endLatitude, endLongitude)
 
 ***
 
