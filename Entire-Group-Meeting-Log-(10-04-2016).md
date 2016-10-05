@@ -33,6 +33,20 @@ Entire Group Meeting Log 10/04/2016 :: 7:00pm-9:00pm at Strozier
      
      http://janmatuschek.de/LatitudeLongitudeBoundingCoordinates discusses
      how to perform the radius calculation given a latitude and longitude thru the use of SQL queries.
+     The previous link elaborates on haversine's formula but this only calculates the distance between two given points.
+     Considering we are looking for a range of latitudes and longitudes it would make more sense to use a function that
+     will give us all the events in a given distance.
+     Therefore, we came to the conclusion that for iteration 1, we will calculate the radius of events
+     on the front end level prior to querying by evaluating the zoom distance of the screen 
+
+For iteration 1 there will be no set limit on the screen's zoom level. (i.e.: the user can zoom in/out as much as desired)
+And the distance for querying nearby events will be based off how zoomed in the map is.
+
+
+***
+
+The group discussed different themes for the map view and concluded with the following interface:
+![https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png](https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png)
 
 ***
 
