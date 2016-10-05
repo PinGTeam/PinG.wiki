@@ -48,6 +48,9 @@ And the distance for querying nearby events will be based off how zoomed in the 
 The group discussed different themes for the map view and concluded with the following interface:
 ![https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png](https://github.com/PinGTeam/PinG/blob/master/ping%20screens.png)
 
+We also discussed the syntax for the back-end stored procedure that queries the events in a given coordinate plane.
+GetEventInArea(beginLatitude, beginLongitude, endLatitude, endLongitude)
+
 ***
 
 The team is now on the same page and knowledgeable in every area
