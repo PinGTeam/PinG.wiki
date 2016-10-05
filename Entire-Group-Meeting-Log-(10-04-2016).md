@@ -58,6 +58,8 @@ As we discussed our progress on PinG, we realized we had an issue with our metho
 
 Problem: given the constraints of the database being located on FSU's dbsrv2.cs.fsu.edu, we must be logged into either linprog or websrv2 in order to call the stored procedures located on the MySQL database. This presented issues with our previous plan because we were going to use Flask as a middle tier layer. Systems group will be contacted tomorrow to see if Flask is still a potential option. However, in the case that we cannot use flask, we agreed on using implicit PHP scripts and host them on FSU's websrv2 for the middle-tier in order to properly communicate with the back-end and front-end.
 
+Edit: Upon encountering this issue, Yu Wang, the head of systems group, was contacted to see if it would be possible to connect to dbsrv2 through an external source other than linprog or the webserver. And the answer was no, we cannot. However, he said that there is in fact a python 2.7 interpreter on the webserver. So we will see if there is a possibility to run flask on the webserver!!
+
 ***
 
 The team is now on the same page and knowledgeable in every area
