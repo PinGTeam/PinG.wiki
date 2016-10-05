@@ -53,6 +53,10 @@ GetEventInArea(beginLatitude, beginLongitude, endLatitude, endLongitude)
 
 ***
 
+Additionally, given the constraints of the database being located on FSU's dbsrv2.cs.fsu.edu, we must be logged into either linprog or websrv2 in order to call the stored procedures located on the MySQL database. Therefore, we agreed on using implicit PHP scripts for the middle-tier in order to properly communicate with the back-end and front-end.
+
+***
+
 The team is now on the same page and knowledgeable in every area
 due to efficient communication regarding all aspects of the project.
 
