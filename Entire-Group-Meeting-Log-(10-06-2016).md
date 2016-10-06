@@ -7,30 +7,25 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
      Reminders:
 
      Discussion:
+     * Discuss spike solutions: http://www.extremeprogramming.org/map/project.html
+     * Must create automated unit tests not just for IOS and Android,
+     but also for the DB and the middle-tier.
+     * The school's dbsrv2 database server does not allow remote access
+     to the server in order to provide better security.
+     * Because of this, we signed up for a student pack through github in order to
+     get credit to digitalstorm.com so we could host our own linux server.
+     * Having our own server will allow us to create a well developed middle-tier
+     layer in order to properly communicate between the back-end and front-end.
+     * Having our own server also provides us the ability to remotely connect to the database. 
 
      Sharing work:
      * Go around and talk about work done on the project since last meeting.
      * Discuss specific user stories that were accomplished / in-progress since last meeting.
      * Discuss any major problems/breakthroughs so far this iteration.
 
-
+***
+     Meeting discussion:  
 ***
 
-     Meeting discussion:
-     
-
-
-***
-
-
-***
-
-
-***
-
-The team is now on the same page and knowledgeable in every area
-due to efficient communication regarding all aspects of the project.
-
-Each group will continue to work on their portion of the project
-until our next meeting on Thursday.
+Each group will continue to work on their portion of the project until our next meeting on Tuesday which we will then focus more on the documentation for Milestone 3.
 
