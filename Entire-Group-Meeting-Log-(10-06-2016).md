@@ -20,6 +20,12 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
      * Having our own server will allow us to create a well developed middle-tier layer in order to properly communicate between the back-end and front-end.
      * Having our own server also provides us the ability to remotely connect to the database. 
 
+     * We need to setup SSH keys for our github group so we can connect via command line and print the text-based git log.
+     * We need to also keep in mind that when we start editing code, we must create a separate branch on GIT to edit code that is not yet finalized. Only after the code is finished should it be committed to the master branch.
+     i.e.: We will need separate branches for the middle-tier, DB, IOS, and Android portions of the project.
+     * If you perform any changes to source code, please commit them to a seperate branch and don't just keep them local on your computer.
+     -> This is necessary in order to satisfy our commit quota. We should be committing all changes so everything gets logged.
+
      Sharing work:
      * Go around and talk about work done on the project since last meeting.
      * Discuss specific user stories that were accomplished / in-progress since last meeting.
