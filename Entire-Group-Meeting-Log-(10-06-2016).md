@@ -8,14 +8,10 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
 
      Discussion:
      * Discuss spike solutions: http://www.extremeprogramming.org/map/project.html
-     * Must create automated unit tests not just for IOS and Android,
-     but also for the DB and the middle-tier.
-     * The school's dbsrv2 database server does not allow remote access
-     to the server in order to provide better security.
-     * Because of this, we signed up for a student pack through github in order to
-     get credit to digitalstorm.com so we could host our own linux server.
-     * Having our own server will allow us to create a well developed middle-tier
-     layer in order to properly communicate between the back-end and front-end.
+     * Must create automated unit tests not just for IOS and Android, but also for the DB and the middle-tier.
+     * The school's dbsrv2 database server does not allow remote access to the server in order to provide better security.
+     * Because of this, we signed up for a student pack through github in order to get credit to digitalstorm.com so we could host our own linux server.
+     * Having our own server will allow us to create a well developed middle-tier layer in order to properly communicate between the back-end and front-end.
      * Having our own server also provides us the ability to remotely connect to the database. 
 
      Sharing work:
