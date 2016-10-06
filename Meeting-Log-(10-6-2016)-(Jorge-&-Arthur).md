@@ -20,7 +20,7 @@ Tasks Complete:
     -Details:
         We have created an Android activity that allows the user to input their user id,
         first name, and second name. They then hit sign in and are sent to the map page.
-    -Set up second page with out button for adding a ping.
+    -Set up second page with button for adding a ping.
     -Able to load app on physical phone.
 
 Things To Do:
