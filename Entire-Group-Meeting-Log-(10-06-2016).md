@@ -38,6 +38,10 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
 
 ***
      Meeting discussion:  
+     * The MySQL database and Flask was successfully setup/installed on the Ubuntu server.
+     *  
+     * 
+     * 
 ***
 
 Each group will continue to work on their portion of the project until our next meeting on Tuesday which we will then focus more on the documentation for Milestone 3.
