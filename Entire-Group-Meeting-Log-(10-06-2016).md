@@ -10,7 +10,8 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
      - HW 2 Round 2 (due 10/19)
      - Milestone 3 (due 10/19)
 
-     Considering milestone 3 is due the 19th and we have a good amount of things due before then, we must finish the source code ASAP, so we can start unit testing and finishing up milestone 3.
+     - Considering milestone 3 is due the 19th and we have a good amount of things due before then, we must finish the source code ASAP, so we can start unit testing and finishing up milestone 3.
+
      Discussion:
      * Discuss spike solutions: http://www.extremeprogramming.org/map/project.html
      * Must create automated unit tests not just for IOS and Android, but also for the DB and the middle-tier.
