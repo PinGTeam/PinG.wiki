@@ -26,6 +26,11 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
      * If you perform any changes to source code, please commit them to a seperate branch and don't just keep them local on your computer.
      -> This is necessary in order to satisfy our commit quota. We should be committing all changes so everything gets logged.
 
+      Helpful links:
+
+      https://raymii.org/s/tutorials/Shared_Git_repository_via_ssh_for_multiple_users.html (for setting up GIT ssh for multiple users)
+      https://coderwall.com/p/euwpig/a-better-git-log (helpful for creating git log)
+
      Sharing work:
      * Go around and talk about work done on the project since last meeting.
      * Discuss specific user stories that were accomplished / in-progress since last meeting.
