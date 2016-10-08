@@ -10,6 +10,7 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
        -> Restrictions on longitude: -180 -> +180
        -> Restrictions on latitude: -90 -> +90
      * Need makefile that runs a bash script, which will then call MyTAP unit tests.
+     * Develop MyTAP test cases.
      * Setup user environment for test user to be able to efficiently run unit tests.
 
 ***
