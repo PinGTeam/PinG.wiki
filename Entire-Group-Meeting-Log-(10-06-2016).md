@@ -46,9 +46,15 @@ Entire Group Meeting Log 10/06/2016 :: 7:00pm-9:00pm at Strozier
      * The latitudes and longitudes retrieved from the Flask will find the location on the map.
      * In iteration 1 all events in the Flask database will be displayed on the map.
      * In iteration 2 only events within a general vicinity of the user will be displayed on the map.
-     * We also drew a diagram to portray our idea of how we will calculate the search area on the map. 
-     * https://files.slack.com/files-tmb/T2CNU43KK-F2LF2MBRQ-1dc8435c8d/iteration_2_stored_procedure_for_fetching_coordinates_720.png
+
+
+We also drew a diagram to portray our idea of how we will calculate the search area on the map. 
+
+![https://files.slack.com/files-tmb/T2CNU43KK-F2LF2MBRQ-1dc8435c8d/iteration_2_stored_procedure_for_fetching_coordinates_720.png](https://files.slack.com/files-tmb/T2CNU43KK-F2LF2MBRQ-1dc8435c8d/iteration_2_stored_procedure_for_fetching_coordinates_720.png)
+
 ***
+
+
 
 Each group will continue to work on their portion of the project until our next meeting on Tuesday which we will then focus more on the documentation for Milestone 3.
 
