@@ -50,5 +50,4 @@ In conclusion:
 
 [GeoJSON Reference](http://geojson.org/geojson-spec.html)
 
-The sprint backlog will be updated to show the work done in this meeting.
 [The sprint backlog will be updated to show the work done in this meeting.](https://github.com/PinGTeam/PinG/tree/master/backlogs)
