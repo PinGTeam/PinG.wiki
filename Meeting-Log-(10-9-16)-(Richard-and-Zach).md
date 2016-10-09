@@ -30,5 +30,6 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
 
 To ensure reliable unit tests, we must be updating the test database automatically on a weekly basis with a SQL dump of the actual database. This prevents important database data from potentially getting corrupted, while being able to accurately unit test the stored procedures and functions present on the database.
 
+We still need to add constraints on the Event table. We will do this next meeting.
 
 ***
