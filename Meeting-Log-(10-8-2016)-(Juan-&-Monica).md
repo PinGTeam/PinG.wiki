@@ -16,8 +16,12 @@ Monica and Juan would research on each of their computers and for coding they us
           We connected to our digitalocean server.
      * Calling stored procedures was a challenge because SQLAlchemy does not provide a generalized way at accessing some DBAPI functions.
      * We had to use a raw connection to the database to be able to call stored procedures.     
-     *Added elements to the tables by calling the stored procedures to ensure it worked.
-     * Set up JSON formatting for inputted events.
+     * Added elements to the tables by calling the stored procedures to ensure it worked.
+     * Set up HTTP Get and Post methods for the following actions:
+           * Get all events()
+           * Get near events(topLat,topLon,botLat,botLon)
+           * Insert User(userName,firstName,lastName)
+           * Insert Event(lat,lonfirstName,lastName)
      * blah
 
 
