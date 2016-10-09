@@ -1,4 +1,4 @@
-**Individual Group Meeting Log 10/09/2016 :: X:XX-X:XX**
+**Individual Group Meeting Log 10/09/2016 :: 4:00-6:30**
 
 Involving Richard Hamm and Zach Sirotto in regards to developing the database for iteration 1.
 
@@ -20,6 +20,15 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
 
 **Completed Tasks on 10/09/2016:**
 
-     * 
+     * Fixed up stored procedure for GetEvents()
+     * Tested it manually.
+     * Created unit tests for testing InsertUser(). Still working on InsertEvent() and GetEvents().
+     * Due to the possibility of future design changes, the unit tests will be ran on the `test` database in order
+       to not interfere with real-time transactions being done on the `ping` database/system.
+     * Created a script that runs automatically every week in order to perform a MySQL dump of `ping` database for repopulating the test database with up-to-date data.
+     
+
+To ensure reliable unit tests, we must be updating the test database automatically on a weekly basis with a SQL dump of the actual database. This prevents important database data from potentially getting corrupted, while being able to accurately unit test the stored procedures and functions present on the database.
+
 
 ***
