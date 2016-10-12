@@ -12,7 +12,10 @@ The following are the methods available:
      162.243.15.139/getnearevents?topLongitude=-176&topLatitude=8&bottomLongitude=170&bottomLatitude=-8
      162.243.15.139/adduser -- POST METHOD
         inputs: UserName, Name, LName
-     162.243.15.139/addevent -- POST METHOD (currently unavailable)
-        inputs: One GeoJSON feature as text
+        output: userID
+     162.243.15.139/addevent -- POST METHOD (available!!)
+        inputs: location
+        output: "hello"
+
 ***
 
