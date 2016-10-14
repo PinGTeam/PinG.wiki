@@ -22,5 +22,6 @@ Entire Group Meeting Log 10/13/2016 :: 7:00pm-9:00pm at Strozier 107J
      Current Issues:
      *The android app is only working on Jorge's phone.
  
+     -By the end of the meeting, Jorge and Arthur managed download the android app on phones that have android 4.4.4 or better.
 
 ***
