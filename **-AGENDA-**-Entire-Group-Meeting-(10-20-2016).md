@@ -11,8 +11,4 @@ Entire Group Meeting Log 10/20/2016 :: 7:30pm-9:00pm at Strozier 107J
      - Draw/Build wireframes of the UI for iteration two to guide ANDROID and IOS teams
      - Re-assign teams for pair programming if needed/desired
 
-     Discussion:
-     *
-     Current Issues:
-     *
 ***
