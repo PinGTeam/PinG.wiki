@@ -9,7 +9,8 @@ Entire Group Meeting Log 10/13/2016 :: 7:00pm-9:00pm at Strozier 107J
      - HW 2 Round 1 Revisions (due 10/19)
      - Milestone 3 (due 10/19)
 
-     - By next Tuesday we must have a fully functioning application, we have to reschedule our meeting time with Andrew  
+     - By next Tuesday we must have a fully functioning application, we have to reschedule our
+       meeting time with Andrew  
        for Tuesday at around 7PM. 
      - Create an agenda by Tuesday for meeting with Andrew.
 
@@ -22,6 +23,7 @@ Entire Group Meeting Log 10/13/2016 :: 7:00pm-9:00pm at Strozier 107J
      Current Issues:
      *The android app is only working on Jorge's phone.
  
-     -By the end of the meeting, Jorge and Arthur managed download the android app on phones that have android 4.4.4 or better.
+     -By the end of the meeting, Jorge and Arthur managed download the android app on
+      phones that have android 4.4.4 or better.
 
 ***
