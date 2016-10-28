@@ -9,7 +9,9 @@ Entire Group Meeting Log 10/27/2016 :: 7:00pm-9:00pm at Strozier 107H
      Meeting To-Dos:
      - Milestone 4 (due 11/9)
      - GitHub command line crash course
+***
 
+***
      Discussion:
      -Jorge explained Zach the code on the Android end, and Koji explained Monica the code on the iOS end.
      -Koji, Monica and Jordan added a sign up page that checks if the user left blank spaces and if the user password does not match.
