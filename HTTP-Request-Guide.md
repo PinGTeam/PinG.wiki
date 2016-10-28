@@ -9,16 +9,28 @@ You need to go to this IP
 The following are the methods available:
 ***
      162.243.15.139/getallevents -- GET METHOD
+     
      162.243.15.139/getnearevents?topLongitude=-176&topLatitude=8&bottomLongitude=170&bottomLatitude=-8
-        example output:
-        {"features": [{"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event", "eventName": "Party_at_Juans_House", "time": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}], "type": "FeatureCollection"}
+        example output for both methods:
+        {"features": [{"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event", "eventName": "Party_at_Juans_House", "startTime": "2016-10-08 16:37:00","endTime": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}], "type": "FeatureCollection"}
+     
      162.243.15.139/adduser -- POST METHOD
-        inputs: UserName, Name, LName
-        output: userID
-     162.243.15.139/addevent -- POST METHOD (available!!)
-        inputs: location
+        inputs: userName, firstName, lastName, password (Base64 encoded), email 
+        output: -1 -- if Email exists in database
+                -2 -- if UserName exists in database
+                -3 -- if both Email and UserName already exist in database
+                 1 -- if Success
+
+     162.243.15.139/addevent -- POST METHOD
+        inputs: Event
         example input:
-        {"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event", "eventName": "Party_at_Juans_House", "time": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}
-        output: "hello"
+        {"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event", "eventName": "Party_at_Juans_House","startTime": "2016-10-08 16:37:00","endTime": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}
+        output: "1"
+
+     162.243.15.139/login -- POST METHOD
+        inputs: userName, password
+        output: user JSON object
+        example output:
+        {"userID":1,"userName":"John123","firstName":"John","lastName":"Mon"}
 ***
 
