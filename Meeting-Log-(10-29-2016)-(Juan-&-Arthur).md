@@ -12,6 +12,16 @@ Involving Juan Alfaro and Arthur Karapeteas in order to advance with the develop
 
      * Wrapped up functionality for registering and login in.
 
-     * Started implementing functionality to edit events on the database.
+     * Started implementing functionality to edit events
+
 ***
 
+**Completed Tasks on 10/29/2016:**
+
+     * Finished functionality for registering and login in.
+
+     * Started implementing functionality for editing events.
+     
+     * Started implementing functionality for limiting event queries to only active events.
+
+***
