@@ -26,7 +26,7 @@ Involving Juan Alfaro and Arthur Karapeteas in order to advance with the develop
 
 ***
 
-***Goals for Next Meeting**
+**Goals for Next Meeting**
 
      * Start changing Get Events to only get active events by checking time 24hr
      
