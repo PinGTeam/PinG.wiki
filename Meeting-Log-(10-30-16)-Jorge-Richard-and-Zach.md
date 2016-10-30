@@ -1,6 +1,6 @@
 **Individual Group Meeting Log 10/30/2016 :: 2:00-5:00**
 
-Involving Richard Hamm and Zach Sirotto in regards to developing the database for iteration 1.
+Involving Richard Hamm, Zach Sirotto, and Jorge Torres-Aldana in regards to developing the front-end android application for iteration 2.
 
 ***
 
