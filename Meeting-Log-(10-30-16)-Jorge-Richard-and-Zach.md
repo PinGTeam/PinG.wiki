@@ -25,12 +25,15 @@ Involving Richard Hamm, Zach Sirotto, and Jorge Torres-Aldana in regards to deve
 ***
 
 **The following are API Keys used for the Google Maps API:**
-     Zach's Google Maps API Key: AIzaSyAbNLGa_u98l2fQSxQnrEK1_aLGcTTyZb8
-     Jorge's Google Maps API Key: AIzaSyAmbMng68lTfkhLYyebDwcakM7vNmi6610
+
+     * Zach's Google Maps API Key: AIzaSyAbNLGa_u98l2fQSxQnrEK1_aLGcTTyZb8
+
+     * Jorge's Google Maps API Key: AIzaSyAmbMng68lTfkhLYyebDwcakM7vNmi6610
 
 ***
 
 **Completed Tasks:**
+
      * Fixed issue with Google Maps API Key running on multiple devices.
      
      * Cleaned up login page and uploaded PinG logo.
