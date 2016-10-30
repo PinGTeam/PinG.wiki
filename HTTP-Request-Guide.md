@@ -31,6 +31,9 @@ The following are the methods available:
         inputs: userName, password
         output: user JSON object
         example output:
-        {"userID":1,"userName":"John123","firstName":"John","lastName":"Mon"}
+        {"userID":1,"userName":"John123","firstName":"John","lastName":"Mon"} -- if Success
+        -1 -- if login failed
+
+        
 ***
 
