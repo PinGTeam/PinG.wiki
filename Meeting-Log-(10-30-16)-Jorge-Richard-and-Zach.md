@@ -4,7 +4,8 @@ Involving Richard Hamm and Zach Sirotto in regards to developing the database fo
 
 ***
 
-Discussion:
+**Discussion:**
+     
      * Due to the nature of the Google Maps API, we are required to
      have an individual API key for each system that builds the application.
 
@@ -29,7 +30,7 @@ Discussion:
 
 ***
 
-Completed Tasks:
+**Completed Tasks:**
      * Fixed issue with Google Maps API Key running on multiple devices.
      
      * Cleaned up login page and uploaded PinG logo.
