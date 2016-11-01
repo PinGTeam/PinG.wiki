@@ -28,7 +28,7 @@ The following are the methods available:
         output: "1"
 
      162.243.15.139/login -- POST METHOD
-        inputs: userName, password
+        inputs: userName, password(Base64 encoded)
         output: user JSON object
         example output:
         {"userID":1,"userName":"John123","firstName":"John","lastName":"Mon"} -- if Success
