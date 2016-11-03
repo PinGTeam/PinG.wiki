@@ -30,7 +30,7 @@ Entire Group Meeting Log 10/3/2016 :: 7:00pm-9:00pm at Strozier 107H
 
      -When displaying events in the app, we should implement it so the First and Last name of the User who created the event is visible to everyone looking at the annotation. Not the username.
      -Instead of the front-ends sending in the top right and bottom left corners, Android and iOS only have to send in the center point of the user, the back end will then determine which events will be visible to the user based off their current location. This makes the jobs for the front-end a lot easier. 
-
+     -Still need both front ends to add Event editing functionality. The edit event functionality is going to be a separate call, not addevent, that way we can not overcomplicate addevent while still having an easy way of maintaining the unique event ID.
 
 
 
