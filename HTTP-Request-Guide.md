@@ -10,7 +10,7 @@ The following are the methods available:
 ***
      162.243.15.139/getallevents -- GET METHOD
      
-     162.243.15.139/getnearevents?topLongitude=-176&topLatitude=8&bottomLongitude=170&bottomLatitude=-8 -- GET METHOD
+     162.243.15.139/getnearevents?longitude=-176&latitude=-8 -- GET METHOD (latitude and longitude are the position of user)
         example output for both methods:
         {"features": [{"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event", "eventName": "Party_at_Juans_House", "startTime": "2016-10-08 16:37:00","endTime": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}], "type": "FeatureCollection"}
      
