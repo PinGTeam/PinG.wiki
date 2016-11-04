@@ -12,7 +12,7 @@ The following are the methods available:
      
      162.243.15.139/getnearevents?longitude=-176&latitude=-8 -- GET METHOD (latitude and longitude are the position of user)
         example output for both methods:
-        {"features": [{"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"eventID" : 1, "description": "This is a test event", "firstName":"jonny", "lastName": "jonnayy"," "eventName": "Party_at_Juans_House", "startTime": "2016-10-08 16:37:00","endTime": "2016-10-08 16:37:00", "userID": 1}, "type": "Feature"}], "type": "FeatureCollection"}
+        {"features": [{"geometry": {"coordinates": [-84.281616, 30.433243], "type": "Point"}, "properties": {"description": "descriptasd", "endTime": "2018-10-10 10:20:20", "eventID": 10, "eventName": "jonnyspary", "firstName": "userFirst1", "lastName": "userLast1", "startTime": "2018-10-10 02:20:20", "userID": 1}, "type": "Feature"}, {"geometry": {"coordinates": [-84.196472, 30.433243], "type": "Point"}, "properties": {"description": "descriptasd", "endTime": "2018-10-10 10:20:20", "eventID": 11, "eventName": "jonnjaunry", "firstName": "userFirst1", "lastName": "userLast1", "startTime": "2018-10-10 02:20:20", "userID": 1}, "type": "Feature"}, {"geometry": {"coordinates": [-84.295052, 30.443047], "type": "Point"}, "properties": {"description": "Babby Shower", "endTime": "2016-11-04 02:59:46", "eventID": 16, "eventName": "Adrian Appreciation Party", "firstName": "Koji", "lastName": "Harlow", "startTime": "2016-11-03 23:59:46", "userID": 15}, "type": "Feature"}], "type": "FeatureCollection"}
      
      162.243.15.139/adduser -- POST METHOD
         inputs: userName, firstName, lastName, password (Base64 encoded), email 
