@@ -8,7 +8,7 @@ You need to go to this IP
 
 The following are the methods available:
 ***
-     162.243.15.139/getallevents -- GET METHOD
+     162.243.15.139/getallevents -- GET METHOD [DEPRICATED]
      
      162.243.15.139/getnearevents?longitude=-176&latitude=-8 -- GET METHOD (latitude and longitude are the position of user)
         example output for both methods:
