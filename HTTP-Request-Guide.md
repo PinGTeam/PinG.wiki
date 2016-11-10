@@ -34,6 +34,10 @@ The following are the methods available:
         {"userID":1,"userName":"John123","firstName":"John","lastName":"Mon"} -- if Success
         -1 -- if login failed
 
+     162.243.15.139/attend -- POST METHOD (call when user is attending or canceling his attendance)
+        inputs: userID, eventID
+        output: "attending" -- if user is currently attending
+                "not attending" -- if user is currently not attending
         
 ***
 
