@@ -7,6 +7,7 @@
 ***
 
 **Current Issues for Android:**
+
      - Need to blur out password.
      - Need to be able to call GetEvents() from middle tier.
        -> Need to create a class to store event data.
@@ -20,6 +21,7 @@
 ***
 
 **Current Issues for IOS:**
+
      - Need to slightly redesign UI event pins.
      - Bits and pieces of code needs to be refactored.
      - Need a default zoom level to be implemented for the map.
@@ -35,6 +37,7 @@
      * Need to add event attending system.
 
      * We need to decide on an official color scheme between the two platforms.
+          -> light blue / white / ocean turqouise
      * We need to develop a design for the attending system.
        -> Need to add attending option on events.
           -> Add an attending count.
@@ -42,7 +45,7 @@
      * Polish up the rest of the app.
      * Enhance visual look of GUI.
 
-     * Design for event creation: 
+     * Design for event editing and creation: 
        - Tapping on a ping on the map will bring up a small details window.
        - Clicking on the details window will do one of two things:
           -> If you're the person who made the event, it will edit the event
@@ -56,7 +59,8 @@ We should have different codes on the event screen such as -1 or > 0 in order to
 
 ***
 
-**Deadlines / Reminders:**   
+**Deadlines / Reminders:**
+   
      * Tuesday November 15th : Clean up / Wrap up last iteration of project.
        -> The back end will finalize attending system by this time.
 
@@ -65,6 +69,8 @@ We should have different codes on the event screen such as -1 or > 0 in order to
      * Monday November 21st: Finalize the entire attending system  (TWO WEEKS!!!!)
 
      * Milestone 5 (due 11/30) THREE WEEKS!!!!
+ 
+     * SRS Document (due 12/08) FOUR WEEKS!!!!
 
 ***
 
