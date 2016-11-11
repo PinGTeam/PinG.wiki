@@ -16,7 +16,7 @@ The following are the methods available:
      
      162.243.15.139/getnearevents_alt?longitude=-176&latitude=-8 -- GET METHOD (latitude and longitude are the position of user)
      example output for this method: 
-['{"eventID": 10, "eventName": "jonnyspary", "startTime": "2018-10-10 02:20:20", "firstName": "userFirst1", "latitude": -84.281616, "lastName": "userLast1", "endTime": "2018-10-10 10:20:20", "userID": 1, "longitude": 30.433243, "description": "descriptasd"}', '{"eventID": 11, "eventName": "jonnjaunry", "startTime": "2018-10-10 02:20:20", "firstName": "userFirst1", "latitude": -84.196472, "lastName": "userLast1", "endTime": "2018-10-10 10:20:20", "userID": 1, "longitude": 30.433243, "description": "descriptasd"}']
+     ['{"eventID": 10, "eventName": "jonnyspary", "startTime": "2018-10-10 02:20:20", "firstName": "userFirst1", "latitude": -84.281616, "lastName": "userLast1", "endTime": "2018-10-10 10:20:20", "userID": 1, "longitude": 30.433243, "description": "descriptasd"}', '{"eventID": 11, "eventName": "jonnjaunry", "startTime": "2018-10-10 02:20:20", "firstName": "userFirst1", "latitude": -84.196472, "lastName": "userLast1", "endTime": "2018-10-10 10:20:20", "userID": 1, "longitude": 30.433243, "description": "descriptasd"}']
 
      162.243.15.139/adduser -- POST METHOD
         inputs: userName, firstName, lastName, password (Base64 encoded), email 
