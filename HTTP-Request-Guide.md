@@ -27,7 +27,6 @@ The following are the methods available:
         {"geometry": {"coordinates": [-3.5123, 175.5], "type": "Point"}, "properties": {"description": "This is a test event","eventName": "Party_at_Juans_House","startTime": "2016-10-08 16:37:00","endTime": "2016-10-08 16:37:00"}, "type": "Feature"}
         output: "1"
 
-
      162.243.15.139/addevent -- POST METHOD
         inputs: event
         example input:
