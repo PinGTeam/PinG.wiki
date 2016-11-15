@@ -14,4 +14,4 @@ Tasks Accomplished:
 ***
 Issues:
 
-* Program is crashing while adding a new event.
+* Program is crashing while adding a new event.(fixed)
