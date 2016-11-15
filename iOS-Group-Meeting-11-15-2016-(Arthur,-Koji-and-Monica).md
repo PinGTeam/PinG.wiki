@@ -1,4 +1,4 @@
-**iOS Group Meeting 11/15/2016**
+# **iOS Group Meeting 11/15/2016**
 
 ***
 Tasks Accomplished: 
@@ -9,10 +9,9 @@ Tasks Accomplished:
 * The map can now be centered when refreshed.
 * Fixed some UI errors.
 * Began implementation of new add events, new menu for add events(add events now has its own view).
-***
+
 
 ***
 Issues:
 
 * Program is crashing while adding a new event.
-***
