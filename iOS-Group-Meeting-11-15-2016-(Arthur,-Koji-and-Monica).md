@@ -9,7 +9,7 @@ Tasks Accomplished:
 * The map can now be centered when refreshed.
 * Fixed some UI errors.
 * Began implementation of new add events, new menu for add events(add events now has its own view).
-
+* Added a logout button.
 
 ***
 Issues:
