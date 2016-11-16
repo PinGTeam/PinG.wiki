@@ -8,7 +8,9 @@ You need to go to this IP
 
 The following are the methods available:
 ***
-     162.243.15.139/getallevents -- GET METHOD [DEPRICATED]
+     162.243.15.139/getallevents -- GET METHOD
+         RE-ENABLED to return all the events in the database, not just the active ones
+
      
      162.243.15.139/getnearevents?longitude=-84.294988&latitude=30.44161&userID=1 -- GET METHOD (latitude and longitude are the position of user)
         example output:
