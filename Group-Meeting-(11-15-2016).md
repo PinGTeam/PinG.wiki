@@ -25,5 +25,6 @@ Backend/Middle-tier:
     - GetNearEvents is back up and useable. 
     - Fixed a problem, now GetNearEvents only returns the most recent events associated with users now. 
 
+
      Today, we are focusing more on just shining up the source code and views in the front ends, and less on team communication and design discussion. I believe this to be a good thing, considering we can spend less time talking about implementation and more time practicing it. 
 
