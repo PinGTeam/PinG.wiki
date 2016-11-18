@@ -1,5 +1,6 @@
 Group Meeting Log 11/17/2016 :: 7:00pm-9:00pm at Strozier 107J
 
+***
 ***Middle-Tier Progress Up-Date
      *Attendance Attribute displays how many individuals are attending an event
      *Attending checks if a user is attending or not
@@ -34,3 +35,4 @@ Group Meeting Log 11/17/2016 :: 7:00pm-9:00pm at Strozier 107J
          *We should create a wiki section that includes all the different testing for each tier in the software.
      *Group Assignment SRS Document
      
+***
