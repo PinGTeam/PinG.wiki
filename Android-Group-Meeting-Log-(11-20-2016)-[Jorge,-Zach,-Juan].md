@@ -18,3 +18,7 @@
       * Attending system needs to be finalized.
       * Event details screen needs to allow option for host to edit the event.
 
+***
+
+The sprint backlog has been updated to comply with the progress made.
+https://docs.google.com/spreadsheets/d/1senfE-kuOrbojfwPIfLl_wPEKrLwS5508FemuFWetDI/edit#gid=1051647560
