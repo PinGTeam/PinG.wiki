@@ -15,5 +15,15 @@
 
 ***
 
+**Application is complete. Over break we will look into:**
+
+     - Generating a single binary (apk) file for the PinG app.
+     - Finalizing Unit Tests.
+     - Putting together an archive with unit tests, source code, and apk file.
+     - Creating a README that provides instructions on compiling, running, and executing code.
+     - Working on the SRS Document.
+
+***
+
 The sprint backlog has been updated to comply with the progress made.
 https://docs.google.com/spreadsheets/d/1senfE-kuOrbojfwPIfLl_wPEKrLwS5508FemuFWetDI/edit#gid=1051647560
