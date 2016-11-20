@@ -10,13 +10,8 @@
       * Event listeners implemented on map activity to take user to event edit screen.
       * Middle tier added event hosts to event attending list.
       * Attending system screen has been implemented.
-
-***
-
-**Will be Done by Tonight:**
-
-      * Attending system needs to be finalized.
-      * Event details screen needs to allow option for host to edit the event.
+      * Event details screen restricts editing for users that aren't the host.
+      * Attending system finalized.
 
 ***
 
